@@ -1,13 +1,17 @@
 {
   "version": 1,
   "driveFolder": "https://drive.google.com/drive/folders/1oFVi7o82Zcp1Xj4bXFUVS25xIKkJ-2Nm",
-  "updatedAt": "2026-07-17",
+  "updatedAt": "2026-12-11",
   "references": [
     {
       "id": "COST-01",
       "title": "Horngren's Cost Accounting: A Managerial Emphasis",
       "driveFileId": "1Qa8XiAl4bRNn-yFCLMWVpQEndCprPMa1",
-      "tracks": ["cost_accounting", "managerial_accounting", "cma"],
+      "tracks": [
+        "cost_accounting",
+        "managerial_accounting",
+        "cma"
+      ],
       "type": "university_textbook",
       "priority": "primary",
       "status": "available"
@@ -16,7 +20,9 @@
       "id": "FIN-SOL-01",
       "title": "Solutions for Financial Accounting",
       "driveFileId": "110ZYWDJSaJFsdVN_3sEIyEFyFZZIZLO-",
-      "tracks": ["financial_accounting"],
+      "tracks": [
+        "financial_accounting"
+      ],
       "type": "solutions_archive",
       "priority": "supporting",
       "status": "available",
@@ -26,7 +32,11 @@
       "id": "COST-02",
       "title": "Cost and Management Accounting - Colin Drury (2020)",
       "driveFileId": "1njb5RW21orv6ovbrlxTR_2qw_5bgkvIq",
-      "tracks": ["cost_accounting", "managerial_accounting", "cma"],
+      "tracks": [
+        "cost_accounting",
+        "managerial_accounting",
+        "cma"
+      ],
       "type": "university_textbook",
       "priority": "primary",
       "status": "available"
@@ -35,7 +45,10 @@
       "id": "ADV-01",
       "title": "Advanced Financial Accounting: An IFRS Standards Approach",
       "driveFileId": "1drjFnWV54iHUkLibC8Ef_9bXdQVKp9If",
-      "tracks": ["advanced_accounting", "ifrs"],
+      "tracks": [
+        "advanced_accounting",
+        "ifrs"
+      ],
       "type": "university_textbook",
       "priority": "primary",
       "status": "available"
@@ -44,7 +57,9 @@
       "id": "IFRS-AR-01",
       "title": "المعايير المحاسبية الدولية ومعايير الإبلاغ المالي الدولية",
       "driveFileId": "1m_q59yNFOJC_zchpp8ONNuDqxMWwfkxF",
-      "tracks": ["ifrs"],
+      "tracks": [
+        "ifrs"
+      ],
       "type": "arabic_reference",
       "priority": "supporting",
       "status": "available",
@@ -54,7 +69,10 @@
       "id": "FIN-AR-01",
       "title": "المحاسبة المالية - سعود العامري",
       "driveFileId": "1Ewr2pY_zWY1g8dfbqK7S3S8rQFueHh75",
-      "tracks": ["financial_accounting", "accounting_principles"],
+      "tracks": [
+        "financial_accounting",
+        "accounting_principles"
+      ],
       "type": "arabic_university_textbook",
       "priority": "primary",
       "status": "available"
@@ -63,10 +81,170 @@
       "id": "INT-01",
       "title": "Intermediate Accounting, IFRS Edition, 4e",
       "driveFileId": "1j5Dy5vYFQ9w6AyA2w6fT83Me-tS7j6Pv",
-      "tracks": ["intermediate_accounting", "ifrs", "financial_accounting"],
+      "tracks": [
+        "intermediate_accounting",
+        "ifrs",
+        "financial_accounting"
+      ],
       "type": "university_textbook",
       "priority": "primary",
       "status": "available"
+    },
+    {
+      "id": "OFF-IFRS-15",
+      "title": "IFRS Foundation – IFRS 15",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/",
+      "tracks": [
+        "financial_accounting"
+      ],
+      "type": "official_or_public_crosscheck",
+      "priority": "primary",
+      "status": "available",
+      "usageNote": "المقاطع والروابط التفصيلية وطبيعة التحقق في سجل المراجعة؛ لا يفترض الوصول إلى الكتب الخاصة أو النصوص المشروطة بتسجيل الدخول."
+    },
+    {
+      "id": "OFF-IFRS-9",
+      "title": "IFRS Foundation – IFRS 9",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/",
+      "tracks": [
+        "financial_accounting"
+      ],
+      "type": "official_or_public_crosscheck",
+      "priority": "primary",
+      "status": "available",
+      "usageNote": "المقاطع والروابط التفصيلية وطبيعة التحقق في سجل المراجعة؛ لا يفترض الوصول إلى الكتب الخاصة أو النصوص المشروطة بتسجيل الدخول."
+    },
+    {
+      "id": "OFF-IAS-2",
+      "title": "IFRS Foundation – IAS 2",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/",
+      "tracks": [
+        "financial_accounting"
+      ],
+      "type": "official_or_public_crosscheck",
+      "priority": "primary",
+      "status": "available",
+      "usageNote": "المقاطع والروابط التفصيلية وطبيعة التحقق في سجل المراجعة؛ لا يفترض الوصول إلى الكتب الخاصة أو النصوص المشروطة بتسجيل الدخول."
+    },
+    {
+      "id": "OFF-IAS-16",
+      "title": "IFRS Foundation – IAS 16",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/",
+      "tracks": [
+        "financial_accounting"
+      ],
+      "type": "official_or_public_crosscheck",
+      "priority": "primary",
+      "status": "available",
+      "usageNote": "المقاطع والروابط التفصيلية وطبيعة التحقق في سجل المراجعة؛ لا يفترض الوصول إلى الكتب الخاصة أو النصوص المشروطة بتسجيل الدخول."
+    },
+    {
+      "id": "OFF-IAS-19",
+      "title": "IFRS Foundation – IAS 19",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-19-employee-benefits/",
+      "tracks": [
+        "financial_accounting"
+      ],
+      "type": "official_or_public_crosscheck",
+      "priority": "primary",
+      "status": "available",
+      "usageNote": "المقاطع والروابط التفصيلية وطبيعة التحقق في سجل المراجعة؛ لا يفترض الوصول إلى الكتب الخاصة أو النصوص المشروطة بتسجيل الدخول."
+    },
+    {
+      "id": "OFF-IAS-1",
+      "title": "IFRS Foundation – IAS 1",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-1-presentation-of-financial-statements/",
+      "tracks": [
+        "financial_accounting"
+      ],
+      "type": "official_or_public_crosscheck",
+      "priority": "primary",
+      "status": "available",
+      "usageNote": "المقاطع والروابط التفصيلية وطبيعة التحقق في سجل المراجعة؛ لا يفترض الوصول إلى الكتب الخاصة أو النصوص المشروطة بتسجيل الدخول."
+    },
+    {
+      "id": "OFF-IAS-10",
+      "title": "IFRS Foundation – IAS 10",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-10-events-after-the-reporting-period/",
+      "tracks": [
+        "financial_accounting"
+      ],
+      "type": "official_or_public_crosscheck",
+      "priority": "primary",
+      "status": "available",
+      "usageNote": "المقاطع والروابط التفصيلية وطبيعة التحقق في سجل المراجعة؛ لا يفترض الوصول إلى الكتب الخاصة أو النصوص المشروطة بتسجيل الدخول."
+    },
+    {
+      "id": "OFF-IFRS-18",
+      "title": "IFRS Foundation – IFRS 18",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/",
+      "tracks": [
+        "financial_accounting"
+      ],
+      "type": "official_or_public_crosscheck",
+      "priority": "primary",
+      "status": "available",
+      "usageNote": "المقاطع والروابط التفصيلية وطبيعة التحقق في سجل المراجعة؛ لا يفترض الوصول إلى الكتب الخاصة أو النصوص المشروطة بتسجيل الدخول."
+    },
+    {
+      "id": "OFF-CONCEPTUAL",
+      "title": "IFRS Foundation – Conceptual Framework",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/conceptual-framework/",
+      "tracks": [
+        "financial_accounting"
+      ],
+      "type": "official_or_public_crosscheck",
+      "priority": "primary",
+      "status": "available",
+      "usageNote": "المقاطع والروابط التفصيلية وطبيعة التحقق في سجل المراجعة؛ لا يفترض الوصول إلى الكتب الخاصة أو النصوص المشروطة بتسجيل الدخول."
+    },
+    {
+      "id": "EU-IFRS-2026",
+      "title": "EUR-Lex – EU adopted IFRS text; cross-check corresponding paragraphs, not law for other jurisdictions",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02023R1803-20260308",
+      "tracks": [
+        "financial_accounting"
+      ],
+      "type": "official_or_public_crosscheck",
+      "priority": "supporting",
+      "status": "available",
+      "usageNote": "المقاطع والروابط التفصيلية وطبيعة التحقق في سجل المراجعة؛ لا يفترض الوصول إلى الكتب الخاصة أو النصوص المشروطة بتسجيل الدخول."
+    },
+    {
+      "id": "AASB-IFRS",
+      "title": "AASB – Australian IFRS-equivalent standards; excludes local Aus additions when cross-checking IFRS",
+      "url": "https://standards.aasb.gov.au/",
+      "tracks": [
+        "financial_accounting"
+      ],
+      "type": "official_or_public_crosscheck",
+      "priority": "supporting",
+      "status": "available",
+      "usageNote": "المقاطع والروابط التفصيلية وطبيعة التحقق في سجل المراجعة؛ لا يفترض الوصول إلى الكتب الخاصة أو النصوص المشروطة بتسجيل الدخول."
+    },
+    {
+      "id": "OPENSTAX-FA",
+      "title": "OpenStax – Principles of Financial Accounting (teaching examples; not IFRS authority)",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/1-why-it-matters",
+      "tracks": [
+        "financial_accounting"
+      ],
+      "type": "official_or_public_crosscheck",
+      "priority": "supporting",
+      "status": "available",
+      "usageNote": "المقاطع والروابط التفصيلية وطبيعة التحقق في سجل المراجعة؛ لا يفترض الوصول إلى الكتب الخاصة أو النصوص المشروطة بتسجيل الدخول."
+    },
+    {
+      "id": "OECD-VAT",
+      "title": "OECD – International VAT/GST Guidelines; does not determine domestic tax treatment",
+      "url": "https://legalinstruments.oecd.org/public/doc/350/066a17c7-cc61-48c0-a065-436815d8a823.htm",
+      "tracks": [
+        "financial_accounting"
+      ],
+      "type": "official_or_public_crosscheck",
+      "priority": "supporting",
+      "status": "available",
+      "usageNote": "المقاطع والروابط التفصيلية وطبيعة التحقق في سجل المراجعة؛ لا يفترض الوصول إلى الكتب الخاصة أو النصوص المشروطة بتسجيل الدخول."
     }
   ]
 }
